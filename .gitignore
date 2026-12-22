@@ -1,0 +1,31 @@
+# Local Python environments and generated files
+.venv/
+/.models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local credentials, assistant data, and logs
+.env
+.env.*
+!.env.example
+/memory/data/
+/automation/data/
+*.log
+
+# Local editor and operating system files
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+Thumbs.db
+.DS_Store
+
+# Local project backups
+/checkpoints/

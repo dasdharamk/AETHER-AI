@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "catalog_version": "1.0.0",
+  "lessons": [
+    {
+      "id": "business.greetings",
+      "track": "business",
+      "title": "Workplace greetings",
+      "objective": "Introduce yourself and make a professional request.",
+      "activities": [
+        {
+          "id": "introduce",
+          "kind": "conversation",
+          "question": "You are meeting a new business contact. Greet them and introduce yourself using a fictional name or role.",
+          "example": "初めまして。営業の田中と申します。よろしくお願いいたします。",
+          "explanations": {
+            "en": "Use 初めまして at a first meeting and と申します to introduce yourself formally.",
+            "ja": "初対面では「初めまして」と挨拶し、「と申します」で丁寧に自己紹介します。",
+            "ne": "पहिलो भेटमा 「初めまして」 भन्नुहोस् र औपचारिक परिचयका लागि 「と申します」 प्रयोग गर्नुहोस्。"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a workplace contact"
+          }
+        },
+        {
+          "id": "request",
+          "kind": "conversation",
+          "question": "Ask a coworker politely to review a document.",
+          "example": "お手数ですが、こちらの資料をご確認いただけますか。",
+          "explanations": {
+            "en": "Use ご確認いただけますか to make a polite request. お手数ですが acknowledges the effort.",
+            "ja": "「ご確認いただけますか」で丁寧に依頼し、「お手数ですが」で相手への配慮を示します。",
+            "ne": "विनम्र अनुरोधका लागि 「ご確認いただけますか」 र अर्को व्यक्तिको मेहनतको कदर गर्न 「お手数ですが」 प्रयोग गर्नुहोस्。"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a workplace contact"
+          }
+        }
+      ]
+    },
+    {
+      "id": "business.telephone",
+      "track": "business",
+      "title": "Taking a phone message",
+      "objective": "Explain a colleague’s absence, offer to take a message, and repeat it back.",
+      "activities": [
+        {
+          "id": "take-message",
+          "kind": "conversation",
+          "question": "お世話になっております。青木です。森さんはいらっしゃいますか。\nYou answer for your company. Mori is away from the desk. Explain this, offer to take a message, then confirm the caller’s request.",
+          "example": "申し訳ございません。森は席を外しております。ご伝言をお預かりしましょうか。",
+          "explanations": {
+            "en": "Use 森 without an honorific for your colleague. Offer to take the message, then repeat its subject and requested action.",
+            "ja": "社外の電話では自社の「森」に敬称を付けず、伝言の用件と依頼を復唱します。",
+            "ne": "बाहिरी फोनमा आफ्नै सहकर्मी 「森」 को थरमा आदरसूचक शब्द नजोड्नुहोस्। सन्देशको विषय र अनुरोध दोहोर्‍याउनुहोस्।"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "a receptionist",
+            "partner": "an outside caller"
+          }
+        }
+      ]
+    },
+    {
+      "id": "business.attendance",
+      "track": "business",
+      "title": "Absence and scheduling",
+      "objective": "Notify a supervisor of an absence or delay and propose an alternative meeting time.",
+      "activities": [
+        {
+          "id": "absence",
+          "kind": "conversation",
+          "question": "Tell your supervisor you are taking today off because you feel unwell. Use a fictional reason.",
+          "example": "おはようございます。体調不良のため、本日はお休みをいただきたいです。",
+          "explanations": {
+            "en": "Give a brief reason with ～のため and state whether you are requesting leave or reporting an absence.",
+            "ja": "「～のため」で理由を簡潔に伝え、休みを申し出ます。",
+            "ne": "「～のため」 ले कारण छोटकरीमा बताउनुहोस् र बिदा माग्नुहोस्।"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a supervisor or a client as specified"
+          }
+        },
+        {
+          "id": "lateness",
+          "kind": "conversation",
+          "question": "Tell your supervisor you will be late and give an estimated arrival time.",
+          "example": "電車の遅延で遅れます。９時半ごろ到着する見込みです。",
+          "explanations": {
+            "en": "Use ～見込みです for an estimate. Give the expected arrival time explicitly.",
+            "ja": "到着予定時刻を伝え、「～見込みです」で見通しを示します。",
+            "ne": "आइपुग्ने अनुमानित समय स्पष्ट बताउनुहोस् र अनुमानका लागि 「～見込みです」 प्रयोग गर्नुहोस्。"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a supervisor or a client as specified"
+          }
+        },
+        {
+          "id": "reschedule",
+          "kind": "conversation",
+          "question": "Ask to move a meeting with a client and offer a new day and time.",
+          "example": "打ち合わせの日程を変更していただけますか。木曜日の午後２時はいかがでしょうか。",
+          "explanations": {
+            "en": "Use ～ていただけますか to ask for a change and ～はいかがでしょうか to propose a slot.",
+            "ja": "「～ていただけますか」で変更を依頼し、「～はいかがでしょうか」で候補を提案します。",
+            "ne": "समय सार्न 「～ていただけますか」 र नयाँ समय प्रस्ताव गर्न 「～はいかがでしょうか」 प्रयोग गर्नुहोस्。"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a supervisor or a client as specified"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keigo.register",
+      "track": "keigo",
+      "title": "Three forms of keigo",
+      "objective": "Choose 尊敬語, 謙譲語, or 丁寧語 according to whose action you describe.",
+      "activities": [
+        {
+          "id": "customer",
+          "kind": "conversation",
+          "question": "Ask a customer to look at a document using 尊敬語 for their action.",
+          "example": "こちらの資料をご覧いただけますか。",
+          "explanations": {
+            "en": "ご覧になる raises the customer’s action. 拝見する lowers your own side’s action.",
+            "ja": "お客様が見るときは「ご覧になる」、自分側が見るときは「拝見する」です。",
+            "ne": "ग्राहकले हेर्दा 「ご覧になる」 र आफूले हेर्दा 「拝見する」 प्रयोग हुन्छ।"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "the client or coworker named in the prompt"
+          }
+        },
+        {
+          "id": "self",
+          "kind": "conversation",
+          "question": "Tell a client what time you will visit their office. Use 謙譲語 for your visit.",
+          "example": "明日の午後３時に御社に伺います。",
+          "explanations": {
+            "en": "Use 伺います for your visit to the client and に to mark a specific time.",
+            "ja": "自分が取引先を訪問するときは「伺います」を使い、時刻には「に」を付けます。",
+            "ne": "ग्राहककहाँ आफैँ जाँदा 「伺います」 र निश्चित समयसँग 「に」 प्रयोग गर्नुहोस्।"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "the client or coworker named in the prompt"
+          }
+        },
+        {
+          "id": "polite",
+          "kind": "conversation",
+          "question": "Tell a coworker that your assigned work is finished. Use 丁寧語.",
+          "example": "資料の確認が終わりました。",
+          "explanations": {
+            "en": "終わりました is the polite past form of 終わる.",
+            "ja": "「終わりました」は「終わる」の丁寧な過去形です。",
+            "ne": "「終わりました」 भनेको 「終わる」 को विनम्र भूतकाल हो।"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "the client or coworker named in the prompt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "keigo.relationships",
+      "track": "keigo",
+      "title": "ウチ and ソト",
+      "objective": "Describe the same manager differently to a coworker and to an outside client.",
+      "activities": [
+        {
+          "id": "internal",
+          "kind": "conversation",
+          "question": "Speaking to a coworker at your company, tell them that your manager, Mori, will come to the meeting room.",
+          "example": "森部長が会議室にいらっしゃいます。",
+          "explanations": {
+            "en": "Within your company, 森部長 and いらっしゃいます show respect to the manager.",
+            "ja": "社内では「森部長」と呼び、部長の動作には「いらっしゃいます」などの尊敬語を使います。",
+            "ne": "आफ्नै कम्पनीभित्र हाकिमलाई 「森部長」 भन्नुहोस् र उनको कार्यका लागि 「いらっしゃいます」 प्रयोग गर्नुहोस्。"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a coworker or outside client as specified"
+          }
+        },
+        {
+          "id": "external",
+          "kind": "conversation",
+          "question": "Speaking to an outside client, tell them that Mori, your own manager, will visit their office.",
+          "example": "弊社の森が御社に伺います。",
+          "explanations": {
+            "en": "When addressing a client, Mori belongs to your ウチ. Use 森 and the humble 伺います or polite humble 参ります.",
+            "ja": "取引先（ソト）には自社の森（ウチ）を敬称なしで呼び、「伺います」「参ります」を使います。",
+            "ne": "ग्राहक（ソト）सँग कुरा गर्दा आफ्नै कम्पनीका मोरी（ウチ）को थर मात्र भन्नुहोस् र 「伺います」 वा 「参ります」 प्रयोग गर्नुहोस्。"
+          },
+          "rubric": "Use the relationship and communication objective described in the prompt.",
+          "speaker_roles": {
+            "learner": "an employee",
+            "partner": "a coworker or outside client as specified"
+          }
+        }
+      ]
+    }
+  ]
+}

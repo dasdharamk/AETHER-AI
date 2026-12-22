@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "catalog_version": "1.0.0",
+  "lessons": [
+    {
+      "id": "ja.n5.school-day", "track": "jlpt", "level": "N5", "title": "A day at school",
+      "objective": "Use a place particle, a time word, polite past, and a verb phrase as the subject of 好きです.",
+      "activities": [
+        {
+          "id": "action-place", "kind": "grammar",
+          "question": "空欄に入る助詞を一つ入力してください。\n学校（　）日本語を勉強します。",
+          "example": "図書館で本を読みます。", "answers": ["で"],
+          "explanations": {"en": "Use で for the place where an activity happens. The studying happens at school.",
+            "ja": "動作が行われる場所には「で」を使います。この文では学校で勉強します。",
+            "ne": "कुनै काम हुने ठाउँ जनाउन 「で」 प्रयोग गरिन्छ। यस वाक्यमा पढाइ विद्यालयमा हुन्छ।"}
+        },
+        {
+          "id": "day-before", "kind": "vocabulary",
+          "question": "きょうの一日前を表す言葉を入力してください。\nきのう ／ あした ／ あさって",
+          "example": "きのう、友だちに会いました。", "answers": ["きのう", "昨日"],
+          "explanations": {"en": "きのう means yesterday. あした is tomorrow and あさって is the day after tomorrow.",
+            "ja": "「きのう」は今日の一日前です。「あした」は一日後、「あさって」は二日後です。",
+            "ne": "「きのう」 भनेको आजभन्दा एक दिन अघिको दिन हो। 「あした」 भोलि र 「あさって」 पर्सि हो।"}
+        },
+        {
+          "id": "polite-past", "kind": "grammar",
+          "question": "「読みます」をていねいな過去の形にしてください。\nきのう、本を（　）。",
+          "example": "きのう、映画を見ました。", "answers": ["読みました", "よみました"],
+          "explanations": {"en": "Change 読みます to 読みました for a completed action in polite speech.",
+            "ja": "終わったことをていねいに話すときは、「読みます」を「読みました」にします。",
+            "ne": "सकिएको कामलाई विनम्र शैलीमा बताउँदा 読みます को सट्टा 読みました प्रयोग गर्नुहोस्।"}
+        },
+        {
+          "id": "nominalize-activity", "kind": "grammar",
+          "question": "空欄に「の」か「を」を入れてください。\n本を読む（　）が好きです。",
+          "example": "音楽を聞くのが好きです。", "answers": ["の"],
+          "explanations": {"en": "の turns 本を読む into a noun phrase. が marks that activity as what you like.",
+            "ja": "「の」を付けると「本を読む」が名詞のように使えます。「が」で好きなことを示します。",
+            "ne": "の ले 本を読む लाई संज्ञा पदावली बनाउँछ। が ले मन पर्ने काम जनाउँछ।"}
+        }
+      ]
+    },
+    {
+      "id": "ja.n4.meet-up", "track": "jlpt", "level": "N4", "title": "Change a meeting plan",
+      "objective": "Explain a change of plans, make a request, and compare two travel options.",
+      "activities": [
+        {
+          "id": "polite-reason", "kind": "grammar",
+          "question": "理由を表す言葉を選んで入力してください。\n雨が降っている（　）、今日は家で勉強します。\nので ／ のに",
+          "example": "電車が遅れたので、少し遅く着きました。", "answers": ["ので"],
+          "explanations": {"en": "ので gives a reason. のに marks an outcome that contrasts with what the first clause would lead you to expect.",
+            "ja": "「ので」は理由を表します。「のに」は前の内容から予想されることと違う結果を示します。",
+            "ne": "「ので」 ले कारण जनाउँछ। 「のに」 ले पहिलो खण्डबाट अपेक्षा गरिएको भन्दा फरक नतिजा जनाउँछ।"}
+        },
+        {
+          "id": "meeting-place", "kind": "reading",
+          "question": "連絡：土曜日は駅前で会う予定でしたが、雨が降りそうなので、駅の中の本屋の前に変えます。時間は午後二時のままです。\n新しい待ち合わせ場所はどこですか。場所だけでも、文で答えてもかまいません。",
+          "example": "新しい待ち合わせ場所は駅の中の本屋の前です。",
+          "answers": ["駅の中の本屋の前", "本屋の前", "駅の中の本屋の前です", "本屋の前です", "新しい待ち合わせ場所は駅の中の本屋の前です", "駅の中の本屋の前で会います"],
+          "explanations": {"en": "The meeting moves from outside the station to the front of the bookstore inside it. The time stays at two.",
+            "ja": "駅前から、駅の中にある本屋の前に変わります。午後二時は変わりません。",
+            "ne": "भेट्ने ठाउँ स्टेशनअगाडिबाट स्टेशनभित्रको पुस्तक पसलअगाडि सर्छ। दिउँसो दुई बजेको समय उही रहन्छ।"}
+        },
+        {
+          "id": "polite-request", "kind": "grammar",
+          "question": "「送る」をて形にして、空欄に入れてください。\n地図を（　）ください。",
+          "example": "ここに名前を書いてください。", "answers": ["送って", "おくって"],
+          "explanations": {"en": "Use the て-form of 送る, 送って, before ください to make a request.",
+            "ja": "お願いをするときは「て形＋ください」を使えます。「送る」のて形は「送って」です。",
+            "ne": "अनुरोध गर्दा ください अगाडि て रूप राख्न सकिन्छ। 送る को て रूप 送って हो।"}
+        },
+        {
+          "id": "compare-travel-time", "kind": "grammar",
+          "question": "電車で20分、バスで40分かかります。空欄に入る言葉を選んでください。\nバスより（　）のほうが早く着きます。\n電車 ／ バス",
+          "example": "歩くより自転車のほうが早く着きます。", "answers": ["電車", "でんしゃ"],
+          "explanations": {"en": "In AよりBのほうが, B is the option described by what follows. Here the train arrives sooner.",
+            "ja": "「AよりBのほうが」では、後ろの説明がBに当てはまります。ここでは電車のほうが早く着きます。",
+            "ne": "AよりBのほうが मा पछिको वर्णन B मा लागू हुन्छ। यहाँ रेल छिटो पुग्छ।"}
+        }
+      ]
+    },
+    {
+      "id": "ja.n3.shared-plans", "track": "jlpt", "level": "N3", "title": "Agree on a shared plan",
+      "objective": "Report a shared decision to a colleague and negotiate an alternative in writing.",
+      "activities": [
+        {
+          "id": "decision-owner", "kind": "reading",
+          "question": "案内：各自で資料を印刷する案も出たが、会議で全員が話し合った結果、今回は代表者がまとめて印刷することになった。\n誰が印刷しますか。印刷する人だけでも、文で答えてもかまいません。",
+          "example": "代表者が資料を印刷します。",
+          "answers": ["代表者", "だいひょうしゃ", "代表者です", "代表者が印刷します", "代表者がまとめて印刷します", "代表者が資料を印刷します", "代表者が資料をまとめて印刷します", "資料は代表者がまとめて印刷します", "今回は代表者がまとめて印刷することになった"],
+          "explanations": {"en": "The final decision is that the representative will print the documents for everyone. Individual printing was an earlier proposal.",
+            "ja": "実際に採用されたのは、代表者がまとめて印刷する案です。各自で印刷する案は検討された案です。",
+            "ne": "अन्तिम निर्णयअनुसार प्रतिनिधिले सबैका लागि कागजात छाप्छन्। आ-आफैँ छाप्ने कुरा पहिलेको प्रस्ताव मात्र थियो।"}
+        },
+        {
+          "id": "workplace-handoff", "kind": "reading",
+          "question": "社内メモ：資料は代表者がまとめて印刷します。あなたは午後一時までに人数を代表者に伝えてください。\n引き継ぎを受けた同僚に、あなたの担当を丁寧に伝える文を A・B・C から選んでください。\nA 午後一時までに、私が代表者に人数を伝えます。\nB 午後一時までに、私が資料を印刷するよ。\nC 午後一時に、代表者から人数を聞きます。",
+          "example": "人数を確認したら、私から担当者に連絡します。", "answers": ["A", "午後一時までに、私が代表者に人数を伝えます"],
+          "explanations": {"en": "Use までに for the deadline. Your task is to tell the representative the headcount. The ます ending matches the request for polite speech.",
+            "ja": "「までに」は期限を表します。自分の担当は代表者に人数を伝えることです。「ます」で丁寧に伝えます。",
+            "ne": "までに ले समयसीमा जनाउँछ। आफ्नो जिम्मेवारी प्रतिनिधिलाई सहभागीको संख्या बताउनु हो। ます ले वाक्य विनम्र बनाउँछ।"}
+        },
+        {
+          "id": "offer-alternative", "kind": "conversation",
+          "question": "友人：今週の土曜日、午後三時にいっしょに勉強しませんか。\n都合が合わないという設定で、別の時間を提案してください。",
+          "example": "土曜日の三時は予定があるので、日曜日の午前中ならどうですか。",
+          "speaker_roles": {"learner": "a classmate", "partner": "a classmate arranging a study session"},
+          "rubric": "Respond as a friend arranging study. Accept a brief reason and any feasible alternative time. A reason is optional when the decline is clear. Continue on scheduling, accept polite or plain peer language and avoid asking for a real schedule.",
+          "explanations": {"en": "A clear alternative gives your partner something to respond to. なら can introduce an available time.",
+            "ja": "別の時間を具体的に示すと、相手が返事をしやすくなります。「なら」で都合のいい条件を示せます。",
+            "ne": "अर्को समय स्पष्ट रूपमा सुझाउँदा साथीलाई जवाफ दिन सजिलो हुन्छ। आफूलाई मिल्ने समय जनाउन 「なら」 प्रयोग गर्न सकिन्छ।"}
+        }
+      ]
+    },
+    {
+      "id": "ja.n2.conditional-policy", "track": "jlpt", "level": "N2", "title": "Read a conditional policy",
+      "objective": "Distinguish a condition from an immediate change and paraphrase a policy for a colleague.",
+      "activities": [
+        {
+          "id": "postpone-meaning", "kind": "vocabulary",
+          "question": "「導入を見送る」に最も近い意味を A・B・C から選んでください。\nA 今回は導入しない\nB 予定より早く導入する\nC 導入後に効果を確認する",
+          "example": "費用が確定するまでは、新しい設備の購入を見送る。",
+          "answers": ["A", "今回は導入しない"],
+          "explanations": {"en": "In this context 見送る means deciding against going ahead on this occasion. It leaves open whether the proposal returns later.",
+            "ja": "ここでの「見送る」は、今回は実施しないという意味です。将来の導入まで否定する表現ではありません。",
+            "ne": "यहाँ 「見送る」 को अर्थ यस पटक लागू नगर्ने निर्णय गर्नु हो। पछि फेरि विचार गर्ने सम्भावना खुला रहन्छ।"}
+        },
+        {
+          "id": "policy-evidence", "kind": "reading",
+          "question": "委員会は利用者の要望を受け、開館時間の延長を検討した。ただし、現行の人員では事故時の対応が難しいため、当面は試験的な延長も見送る。必要な人員を確保できた段階で、試験運用の可否を改めて判断する。\n再検討の条件は何ですか。A・B・C から選んでください。\nA 要望を受けること\nB 必要な人員を確保すること\nC 事故がなくなること",
+          "example": "「確保できた段階で」は、必要なものがそろった時点を表します。",
+          "answers": ["B", "必要な人員を確保すること"],
+          "explanations": {"en": "The final sentence makes staffing the trigger for reconsideration. The requests motivated the proposal and do not satisfy that condition.",
+            "ja": "最後の文の「必要な人員を確保できた段階で」が条件です。要望は検討を始めたきっかけです。",
+            "ne": "अन्तिम वाक्यमा आवश्यक कर्मचारी जुटेपछि पुनर्विचार गर्ने भनिएको छ। प्रयोगकर्ताको माग प्रारम्भिक कारण मात्र हो।"}
+        },
+        {
+          "id": "spoken-paraphrase", "kind": "reading",
+          "question": "「必要な人員を確保でき次第、試験運用の可否を再検討します。」を同僚に口頭で伝えるなら、どれが最も近いですか。\nA 人がそろったら、試しに運用できるか、もう一度考えます。\nB 人がそろったら、すぐに試験運用を始めます。\nC 試験運用が終わったら、人を集めます。",
+          "example": "準備が整い次第、連絡します。 → 準備ができたら、すぐ連絡します。", "answers": ["A", "人がそろったら、試しに運用できるか、もう一度考えます"],
+          "explanations": {"en": "次第 means as soon as the condition is met. 可否を再検討する means reconsidering whether it is possible. A preserves both ideas without promising a trial.",
+            "ja": "「次第」は条件が整った時点を表し、「可否を再検討する」はできるかどうかを考え直すことです。Aは試験運用を始めると約束していません。",
+            "ne": "次第 ले सर्त पूरा हुनासाथ भन्ने जनाउँछ। 可否を再検討する भनेको सम्भव छ कि छैन भनेर फेरि विचार गर्नु हो। A मा परीक्षण सुरु गर्ने वाचा गरिएको छैन।"}
+        }
+      ]
+    },
+    {
+      "id": "ja.n1.argument-inference", "track": "jlpt", "level": "N1", "title": "Read a qualified argument",
+      "objective": "Infer a writer’s qualified position, adapt it for an audience, and articulate a concession.",
+      "activities": [
+        {
+          "id": "position-and-scope", "kind": "reading",
+          "question": "手続きを簡略化すること自体に異論はない。だが、例外に対応する窓口までなくせば、利用者が抱える負担は減るどころか、表面から見えなくなるだけだ。効率化という名目のもとで誰の負担がどう変わるのかを問わずして、改革の是非は判断できない。\n筆者の主張に最も近いものを A・B・C から選んでください。\nA 簡略化はすべて中止すべきだ\nB 利用者の負担の行方を調べてから改革を評価すべきだ\nC 例外への窓口を廃止すれば改革は成功する",
+          "example": "「異論はない」は、その点には反対しないという限定的な賛成を示すことがあります。",
+          "answers": ["B", "利用者の負担の行方を調べてから改革を評価すべきだ"],
+          "explanations": {"en": "The writer accepts simplification in principle and argues that judging this reform requires examining how the burden shifts.",
+            "ja": "筆者は簡略化そのものには反対していません。負担が誰にどう移るかを確かめたうえで、改革を評価すべきだと述べています。",
+            "ne": "लेखक प्रक्रिया सरल बनाउने कुराको विरोध गर्दैनन्। सुधारको मूल्याङ्कन गर्नुअघि बोझ कसमा कसरी सर्छ भनेर जाँच्नुपर्ने उनको तर्क हो।"}
+        },
+        {
+          "id": "public-facing-revision", "kind": "reading",
+          "question": "「例外に対応する窓口までなくせば、利用者が抱える負担は減るどころか、表面から見えなくなるだけだ。」を、市民向けの案内で懸念として伝えます。意味を保ち、読みやすくした文を A・B・C から選んでください。\nA 窓口を廃止すれば、手続きに困る方は少なくなります。\nB 窓口を廃止する場合も、これまでどおり相談できます。\nC 個別に相談できる窓口がなくなると、手続きに困る方の負担が見えにくくなるおそれがあります。",
+          "example": "書類の不備が見過ごされかねない。 → 書類の不備に気づきにくくなるおそれがあります。", "answers": ["C", "個別に相談できる窓口がなくなると、手続きに困る方の負担が見えにくくなるおそれがあります"],
+          "explanations": {"en": "C names the people affected and presents the concern in plain, polite language. It preserves the distinction between reducing a burden and making it harder to see.",
+            "ja": "Cは影響を受ける人を示し、読みやすい丁寧な文で懸念を伝えています。負担が減ることと、負担が見えにくくなることを区別しています。",
+            "ne": "C ले असर पर्ने मानिसलाई स्पष्ट पार्छ र सरल, विनम्र भाषामा चिन्ता व्यक्त गर्छ। यसले बोझ घट्नु र बोझ देख्न गाह्रो हुनुबीचको भेद कायम राख्छ।"}
+        },
+        {
+          "id": "acknowledge-and-qualify", "kind": "conversation",
+          "question": "議論の相手：図書館の相談予約をすべてオンラインにすれば、待ち時間が減ると思います。\n利点を認めたうえで、残すべき選択肢とその理由を日本語で説明してください。",
+          "example": "予約の効率は上がるでしょう。ただ、ネットを使えない人もいるので、電話でも受け付けるべきです。",
+          "speaker_roles": {"learner": "a participant in a library policy discussion", "partner": "another discussion participant"},
+          "rubric": "Discuss a policy as a peer. Accept any coherent concession, alternative and reason. Discuss the trade-off without claiming there is one correct policy. Ask a follow-up about the learner's stated alternative.",
+          "explanations": {"en": "A concession acknowledges the benefit before narrowing the claim. Give a reason tied to the people affected by your proposed alternative.",
+            "ja": "まず相手の指摘した利点を認め、それが当てはまらない場合を示します。代替案の理由は影響を受ける利用者と結び付けます。",
+            "ne": "पहिले प्रस्तावको फाइदा स्वीकार्नुहोस्, अनि त्यो फाइदा सबैलाई नपुग्ने अवस्था देखाउनुहोस्। विकल्पको कारण प्रभावित प्रयोगकर्तासँग जोड्नुहोस्।"}
+        }
+      ]
+    }
+  ]
+}
